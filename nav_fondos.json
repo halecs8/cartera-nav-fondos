@@ -1,24 +1,24 @@
 {
-  "actualizado": "2026-12-21T14:45:06+00:00",
+  "actualizado": "2026-12-22T13:46:16+00:00",
   "fondos": {
     "IE000ZYRH0Q7": {
       "isin": "IE000ZYRH0Q7",
       "divisa": "EUR",
-      "nav": 12.28,
-      "variacion_importe": 0.31,
-      "variacion_pct": 2.55,
-      "fecha_nav": "2026-12-17",
-      "fecha_nav_label": "17 dic 2026",
+      "nav": 12.47,
+      "variacion_importe": 0.19,
+      "variacion_pct": 1.52,
+      "fecha_nav": "2026-12-18",
+      "fecha_nav_label": "18 dic 2026",
       "nombre": "iShares Developed World Index Fund (IE) S Acc EUR"
     },
     "IE000QAZP7L2": {
       "isin": "IE000QAZP7L2",
       "divisa": "EUR",
-      "nav": 12.81,
-      "variacion_importe": 0.19,
-      "variacion_pct": 1.49,
-      "fecha_nav": "2026-12-17",
-      "fecha_nav_label": "17 dic 2026",
+      "nav": 12.9,
+      "variacion_importe": 0.09,
+      "variacion_pct": 0.69,
+      "fecha_nav": "2026-12-18",
+      "fecha_nav_label": "18 dic 2026",
       "nombre": "iShares Emerging Markets Index Fund (IE) S Acc EUR"
     }
   }
